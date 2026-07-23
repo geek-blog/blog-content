@@ -1,14 +1,18 @@
 {
-  "name": "blog-demo",
+  "name": "geek-blog-content",
   "version": "1.0.0",
-  "description": "Demo blog application powered by blog-engine",
+  "description": "Public GitHub Template for an exact-pinned Geek Blog",
   "type": "module",
   "scripts": {
-    "init": "blog-engine init",
-    "process": "blog-engine process",
-    "dev": "blog-engine dev",
-    "build": "blog-engine build",
-    "preview": "blog-engine preview"
+    "workspace": "node scripts/geek-blog.js",
+    "setup": "node scripts/geek-blog.js setup",
+    "process": "node scripts/geek-blog.js process",
+    "dev": "node scripts/geek-blog.js dev",
+    "build": "node scripts/geek-blog.js build",
+    "preview": "node scripts/geek-blog.js preview",
+    "enhance": "node scripts/geek-blog.js enhance",
+    "doctor": "node scripts/geek-blog.js doctor",
+    "test": "npm run build"
   },
   "keywords": ["blog", "demo", "markdown"],
   "author": "",

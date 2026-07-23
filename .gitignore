@@ -1,9 +1,16 @@
-node_modules
-dist
-.yalc
+node_modules/
+dist/
+.yalc/
 yalc.lock
+.geek-blog/
+*.log
+.env
+.env.local
+.env.*.local
 
 # Auto-generated files
 content/posts.js
 content/metadata.js
 content/pages.js
+public/robots.txt
+public/sitemap.xml

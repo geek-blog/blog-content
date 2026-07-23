@@ -1,0 +1,35 @@
+name: Enhance Draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      specific_file:
+        description: Draft path under content/posts
+        required: true
+        type: string
+      dry_run:
+        description: Preview without writing
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  enhance:
+    runs-on: ubuntu-latest
+    env:
+      GEEK_BLOG_TOKEN: ${{ secrets.GEEK_BLOG_TOKEN }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Run entitled enhancer
+        run: >-
+          npm run enhance --
+          --specific-file "${{ inputs.specific_file }}"
+          ${{ inputs.dry_run && '--dry-run' || '' }}

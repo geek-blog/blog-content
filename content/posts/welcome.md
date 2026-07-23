@@ -5,6 +5,8 @@ author: "Blog Author"
 category: "General"
 excerpt: "Welcome to my blog! This is the first post demonstrating the Markdown to HTML processing capabilities."
 tags: ["welcome", "introduction", "getting-started"]
+comments: false
+commentId: "welcome-v1"
 ---
 
 # Welcome to My Blog
