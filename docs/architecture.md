@@ -2,9 +2,8 @@
 
 ## Ownership
 
-The public starter depends only on the canonical ISC engine at `geek-blog/blog-engine`. `vovka/blog-engine` is a
-fallback mirror and must never appear in an official dependency or lock. The private enhancer is optional authoring
-tooling, not a site runtime dependency.
+The public starter depends only on the canonical ISC engine at `geek-blog/blog-engine`. The private enhancer is
+optional authoring tooling, not a site runtime dependency.
 
 ## Bootstrap
 

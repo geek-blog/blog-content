@@ -72,7 +72,7 @@ The engine emits consent-aware SPA page views plus `article_scroll`, `article_re
 ## Reproducibility
 
 Keep `package-lock.json` and `geek-blog.lock.json` tracked. Keep `.yalc/`, `yalc.lock`, and `.geek-blog/` ignored.
-Official dependencies must never use the fallback `vovka/blog-engine` mirror or a moving branch.
+Official dependencies must use an exact canonical engine commit, never a moving branch.
 
 See [docs/architecture.md](docs/architecture.md) and
 [docs/features/starter-workspace.md](docs/features/starter-workspace.md).
