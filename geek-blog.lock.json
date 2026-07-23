@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "engine": {
+    "repository": "https://github.com/geek-blog/blog-engine.git",
+    "commit": "e5c034990aa81f030300fa8ebea8a9fdd5f5cb4e",
+    "package": "blog-engine",
+    "commands": [
+      "setup",
+      "dev",
+      "build",
+      "process",
+      "preview",
+      "enhance",
+      "doctor",
+      "update"
+    ]
+  },
+  "enhancer": {
+    "optional": true,
+    "repository": "https://github.com/geek-blog/blog-enhancer.git",
+    "commit": "878921443bc72b49f9573d06c78af8a229de5024",
+    "package": "blog-enhancer",
+    "commands": [
+      "enhance"
+    ]
+  }
+}
