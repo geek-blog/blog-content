@@ -2,7 +2,7 @@
 
 This repository is the public Geek Blog GitHub Template.
 
-- Keep `blog-engine` as `file:.yalc/blog-engine`; never use a Git URL or the fallback mirror.
+- Keep `blog-engine` as `file:.yalc/blog-engine`; never use a Git URL.
 - Pin exact canonical engine and enhancer commits in `geek-blog.lock.json`.
 - Keep `package-lock.json` tracked and `.yalc/`, `yalc.lock`, and `.geek-blog/` ignored.
 - Route local and CI commands through `scripts/geek-blog.js`.
